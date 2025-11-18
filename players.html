@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Players - Football Agency Sierra Leone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <h1>Football Agency Sierra Leone</h1>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="players.html">Players</a></li>
+                    <li><a href="matches.html">Matches</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Title -->
+        <section class="page-title">
+            <h2>Our Players</h2>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filter-section">
+            <div class="filters">
+                <select id="position-filter">
+                    <option value="">All Positions</option>
+                    <option value="goalkeeper">Goalkeeper</option>
+                    <option value="defender">Defender</option>
+                    <option value="midfielder">Midfielder</option>
+                    <option value="forward">Forward</option>
+                </select>
+                <select id="sort-filter">
+                    <option value="">Sort by Name</option>
+                    <option value="age-asc">Age (Low to High)</option>
+                    <option value="age-desc">Age (High to Low)</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- Players Grid -->
+        <section class="players-section">
+            <div class="players-grid">
+                <!-- Player 1 -->
+                <div class="player-card">
+                    <img src="john.jpg" alt="John Kamara" class="player-photo">
+                    <h3>John Kamara</h3>
+                    <p class="player-position">Forward - Age 24</p>
+                </div>
+
+                <!-- Player 2 -->
+                <div class="player-card">
+                    <img src="musa.jpg" alt="Jane Smith" class="player-photo">
+                    <h3>Musa Tombo</h3>
+                    <p class="player-position">Midfielder - Age 24</p>
+                </div>
+
+                <!-- Player 3 -->
+                <div class="player-card">
+                    <img src="kei.jpg" alt="Kei Kamara" class="player-photo">
+                    <h3>Kei Kamara</h3>
+                    <p class="player-position">Defender - Age 25</p>
+                </div>
+
+                <!-- Player 4 -->
+                <div class="player-card">
+                    <img src="juma.jpg" alt="Juma Bah" class="player-photo">
+                    <h3>Juma Bah</h3>
+                    <p class="player-position">Goalkeeper - Age 25</p>
+                </div>
+
+                <!-- Player 5 -->
+                <div class="player-card">
+                    <img src="mohamed kallon.jpg" alt="Mohamed kallon" class="player-photo">
+                    <h3>Mohamed kallon</h3>
+                    <p class="player-position">Forward - Age 24</p>
+                </div>
+
+                <!-- Player 6 -->
+                <div class="player-card">
+                    <img src="sullay kai kai.jpg" alt="Sullay Kai Kai" class="player-photo">
+                    <h3>Sullay Kai Kai</h3>
+                    <p class="player-position">Defender - Age 25</p>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more">
+                <button class="btn-load-more">Load More Players</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>Contact: info@fasl.com | Phone: +232 76 678 100</p>
+            <div class="social-links">
+                <a href="#facebook">Facebook</a>
+                <a href="#twitter">Twitter</a>
+                <a href="#instagram">Instagram</a>
+                <a href="#linkedin">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Filter functionality
+        document.getElementById('position-filter').addEventListener('change', function() {
+            console.log('Filter by position: ' + this.value);
+        });
+
+        document.getElementById('sort-filter').addEventListener('change', function() {
+            console.log('Sort by: ' + this.value);
+        });
+
+        // Load more functionality
+        document.querySelector('.btn-load-more').addEventListener('click', function() {
+            alert('Loading more players...');
+        });
+    </script>
+</body>
+</html>
