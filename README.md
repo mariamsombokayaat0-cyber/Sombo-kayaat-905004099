@@ -1,122 +1,19 @@
 # Football Agency Sierra Leone - Website Design
 
 ## Assignment 1: Wireframe & Hand-Drawn Design
+My Assignment 1
 
-This repository contains the design materials for Football Agency Sierra Leone's website - the country's only football agency that manages and sells local players.
+# HOME PAGE SKETCHES AND WIREFRAME 
+<img width="730" height="559" alt="home page" src="https://github.com/user-attachments/assets/ad8d7c1c-07ef-45a2-b107-0a3ed2f49ab1" />
 
-## Project Overview
+# PLAYERS PAGE SKETCHES AND WIREFRAME 
+<img width="744" height="536" alt="Screenshot 2025-11-21 063946" src="https://github.com/user-attachments/assets/42d0c321-af9b-4cfd-9530-61910b32f4e5" />
 
-Football Agency Sierra Leone currently has no website, so this project involves researching, designing, and sketching a website for them. The design focuses on the front-end only with no backend implementation.
+# MATCHES PAGE SKETCHES AND WIREFRAME 
+<img width="769" height="543" alt="matches page - Copy" src="https://github.com/user-attachments/assets/04f6d42f-a20b-4bab-abd9-a6e6e9b1a67a" />
 
-## Files Included
+# ABOUT US PAGE SKETCHES AND WIREFRAME 
+<img width="775" height="557" alt="about us page" src="https://github.com/user-attachments/assets/1d3431d6-e33d-494a-9ee1-82a8cf695466" />
 
-### 1. Hand-Drawn Sketches
-- **File:** `hand-drawn-sketches.md`
-- **Description:** ASCII-based sketches representing hand-drawn designs for all 5 required pages
-- **Pages:** Home, Players, Matches, About Us, Contact
-
-### 2. Digital Wireframes
-- **File:** `wireframes.html`
-- **Description:** Interactive HTML wireframes in grayscale (grey, black, white)
-- **Features:** 
-  - Responsive design
-  - All 5 pages included
-  - Grayscale color scheme
-  - Professional layout structure
-
-## Website Pages
-
-### 1. Home Page
-- **Purpose:** Introduction, news, highlights
-- **Features:**
-  - Hero banner with agency branding
-  - Latest news section
-  - Player highlights showcase
-  - Navigation to all other pages
-
-### 2. Players Page
-- **Purpose:** List of players with profile photos
-- **Features:**
-  - Search and filter functionality
-  - Player grid layout
-  - Profile cards with photos and basic info
-  - Load more players button
-
-### 3. Matches Page
-- **Purpose:** Fixtures and results
-- **Features:**
-  - Upcoming fixtures table
-  - Recent results table
-  - Date, teams, venue, and time information
-  - Clear win/loss/draw indicators
-
-### 4. About Us Page
-- **Purpose:** History, mission, team
-- **Features:**
-  - Mission statement
-  - Company history timeline
-  - Team member profiles
-  - Professional background information
-
-### 5. Contact Page
-- **Purpose:** Address, phone, email, social links
-- **Features:**
-  - Contact form
-  - Complete contact information
-  - Social media links
-  - Map embed placeholder
-
-## Design Specifications
-
-### Color Scheme (Grayscale)
-- **Primary:** Black (#000000)
-- **Secondary:** Dark Gray (#333333)
-- **Background:** White (#FFFFFF)
-- **Accent:** Light Gray (#CCCCCC)
-- **Text:** Dark Gray (#666666)
-
-### Typography
-- **Headers:** Bold, large font
-- **Body text:** Regular, readable font
-- **Navigation:** Medium weight
-- **Buttons:** Bold, uppercase
-
-### Layout Features
-- Clean, professional design
-- Consistent navigation across all pages
-- Mobile-responsive grid system
-- Clear typography hierarchy
-- Prominent call-to-action buttons
-- Social media integration
-- Contact information accessibility
-
-## Contact Information
-
-**Football Agency Sierra Leone**
-- **Address:** 21 Battery Street, Kingtom, Freetown, Sierra Leone
-- **Phone:** +232 76 119 100, +232 78 309 452
-- **Email:** info@slfa.sl, starssierra@gmail.com
-
-## How to View Wireframes
-
-1. Open `wireframes.html` in any web browser
-2. The file contains all 5 pages in a single document
-3. Scroll down to view each page wireframe
-4. The design is responsive and will adapt to different screen sizes
-
-## Next Steps
-
-These wireframes serve as the foundation for:
-1. User interface design
-2. Front-end development
-3. Content management system integration
-4. Mobile app development
-5. Future feature enhancements
-
-## Design Notes
-
-- All wireframes follow a consistent design system
-- Focus on usability and accessibility
-- Professional appearance suitable for a sports agency
-- Easy navigation and clear information hierarchy
-- Mobile-first responsive design approach
+# CONTACT US PAGE SKETCHES AND WIREFRAME 
+<img width="601" height="492" alt="Screenshot 2025-11-18 043019" src="https://github.com/user-attachments/assets/101cfa72-7ccc-47a6-965c-ffd0e6c067a5" />
